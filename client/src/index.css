@@ -1,0 +1,65 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+body{
+  font-family: Arial, sans-serif;
+  background: #0f0f14;
+  color:white;
+}
+.app{
+  min-height:100vh;
+}
+.navbar{
+  height:70px;
+  display:flex;
+  align-items:center;
+  padding:0 60px;
+  border-bottom: 1px solid #25252d;
+}
+.navbar h2{
+  font-size:20px;
+}
+.hero{
+  min-height: calc(100vh-70px);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding: 40px 20px;
+}
+.hero h1{
+  font-size: 52px;
+  max-width: 800px;
+  margin-bottom: 20px;
+}
+.hero p{
+  color: #a1a1aa;
+  font-size:18px;
+  max-width:650px;
+  line-height:1.6;
+  margin-bottom:35px;
+}
+.repo-input{
+  display:flex;
+  width:700px;
+  max-width:100%;
+}
+.repo-input input{
+  flex:1;
+  padding:16px;
+  border:1px solid #30303a;
+  background: #18181f;
+  color:white;
+  font-size:15px;
+}
+.repo-input button{
+  padding: 16px 25px;
+  border:none;
+  background: #7c3aed;
+  color:white;
+  font-size:15px;
+  cursor:pointer;
+}
